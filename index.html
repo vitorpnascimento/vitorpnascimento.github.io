@@ -1,0 +1,544 @@
+<!DOCTYPE html>
+<html lang="pt-BR" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Vitor Nascimento — Engenheiro de Software. Co-fundador da SOB Solution. São Paulo, Brasil." />
+  <title>Vitor Nascimento — Engenheiro de Software</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- Progress Bar -->
+  <div id="progress-bar"></div>
+
+  <!-- Custom Cursor -->
+  <div class="cursor" id="cursor"></div>
+
+  <!-- Navigation -->
+  <nav id="navbar">
+    <div class="nav-inner">
+      <a href="#home" class="nav-logo">VN<span class="logo-dot">.</span></a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home" class="nav-link">Início</a></li>
+        <li><a href="#sobre" class="nav-link">Sobre</a></li>
+        <li><a href="#experiencia" class="nav-link">Experiência</a></li>
+        <li><a href="#habilidades" class="nav-link">Habilidades</a></li>
+        <li><a href="#formacao" class="nav-link">Formação</a></li>
+        <li><a href="#contato" class="nav-link">Contato</a></li>
+      </ul>
+      <div class="nav-right">
+        <button id="themeToggle" aria-label="Alternar tema">
+          <svg class="icon-sun" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="5"></circle>
+            <line x1="12" y1="1" x2="12" y2="3"></line>
+            <line x1="12" y1="21" x2="12" y2="23"></line>
+            <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+            <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+            <line x1="1" y1="12" x2="3" y2="12"></line>
+            <line x1="21" y1="12" x2="23" y2="12"></line>
+            <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+            <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+          </svg>
+          <svg class="icon-moon" xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+        <button class="hamburger" id="hamburger" aria-label="Menu" aria-expanded="false">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ==========================================
+       HERO
+  =========================================== -->
+  <section id="home" class="hero">
+    <div class="hero-sidebar">
+      <span class="hero-sidebar-text">PORTFÓLIO · 2024 ·</span>
+    </div>
+    <div class="hero-main">
+      <p class="hero-eyebrow">ENGENHEIRO DE SOFTWARE · DISPONÍVEL</p>
+      <h1 class="hero-name">
+        <span class="name-line name-first">VITOR</span>
+        <span class="name-line name-last">NASCIMENTO<span class="accent-dot">.</span></span>
+      </h1>
+      <hr class="hero-rule" />
+      <div class="hero-meta">
+        <span class="hero-meta-left">Co-fundador · SOB Solution · FIAP</span>
+        <span class="hero-meta-year">2024</span>
+      </div>
+      <p class="hero-desc">Construo soluções tecnológicas que fazem diferença — de sistemas web a gestão de projetos de TI.</p>
+      <div class="hero-links">
+        <a href="https://www.linkedin.com/in/vitor-nascimento-25796224a/" target="_blank" rel="noopener noreferrer" class="hero-link">
+          LinkedIn <span class="link-arrow">↗</span>
+        </a>
+        <a href="https://github.com/vitorpnascimento" target="_blank" rel="noopener noreferrer" class="hero-link">
+          GitHub <span class="link-arrow">↗</span>
+        </a>
+        <a href="mailto:vitorpnascimento2005@gmail.com" class="hero-link">
+          Email <span class="link-arrow">↗</span>
+        </a>
+      </div>
+    </div>
+    <div class="hero-monogram" aria-hidden="true">VN</div>
+  </section>
+
+  <!-- Marquee Belt -->
+  <div class="marquee-belt" aria-hidden="true">
+    <div class="marquee-track">
+      <div class="marquee-inner">
+        ENGENHEIRO DE SOFTWARE <span class="marquee-sep">·</span>
+        SOB SOLUTION <span class="marquee-sep">·</span>
+        FIAP <span class="marquee-sep">·</span>
+        SÃO PAULO <span class="marquee-sep">·</span>
+        DESENVOLVIMENTO WEB <span class="marquee-sep">·</span>
+        SUPORTE DE TI <span class="marquee-sep">·</span>
+        GESTÃO DE PROJETOS <span class="marquee-sep">·</span>
+        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+      </div>
+      <div class="marquee-inner">
+        ENGENHEIRO DE SOFTWARE <span class="marquee-sep">·</span>
+        SOB SOLUTION <span class="marquee-sep">·</span>
+        FIAP <span class="marquee-sep">·</span>
+        SÃO PAULO <span class="marquee-sep">·</span>
+        DESENVOLVIMENTO WEB <span class="marquee-sep">·</span>
+        SUPORTE DE TI <span class="marquee-sep">·</span>
+        GESTÃO DE PROJETOS <span class="marquee-sep">·</span>
+        &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+      </div>
+    </div>
+  </div>
+
+  <!-- ==========================================
+       SOBRE — 01
+  =========================================== -->
+  <section id="sobre" class="section">
+    <div class="section-inner">
+      <div class="section-header">
+        <span class="sec-num">01</span>
+        <h2 class="sec-title">SOBRE MIM</h2>
+        <hr class="sec-rule" />
+      </div>
+
+      <div class="sobre-layout">
+        <div class="sobre-text reveal">
+          <p class="sobre-lead">Apaixonado por tecnologia e inovação, transformo ideias em soluções reais.</p>
+          <p>Sou <strong>Vitor Nascimento</strong>, engenheiro de software em formação pela FIAP em São Paulo. Desde cedo, desenvolvi fascínio por sistemas, diagnósticos técnicos e pela interseção entre tecnologia e pessoas — o que me levou a construir uma trajetória multidisciplinar que une desenvolvimento, suporte e liderança.</p>
+          <p>Em 2023, co-fundei a <strong>SOB Solution</strong>, empresa focada em soluções tecnológicas para negócios. Essa experiência me deu uma visão ampla do ciclo de vida de um produto: da concepção técnica à entrega ao cliente, passando por gestão de projetos e decisões estratégicas. Simultaneamente, atuo como estagiário de suporte de TI na <strong>Planeja-TI</strong>, consolidando habilidades práticas em infraestrutura e atendimento técnico.</p>
+          <div class="sobre-cta">
+            <a href="#contato" class="btn-solid">Entrar em contato ↓</a>
+            <a href="https://github.com/vitorpnascimento" target="_blank" rel="noopener noreferrer" class="btn-outline">Ver GitHub ↗</a>
+          </div>
+        </div>
+
+        <div class="sobre-sidebar reveal reveal-d2">
+          <div class="info-block">
+            <span class="info-label">Localização</span>
+            <span class="info-value">São Paulo, Brasil</span>
+          </div>
+          <div class="info-block">
+            <span class="info-label">Status</span>
+            <span class="info-value">Disponível para oportunidades</span>
+          </div>
+          <div class="info-block">
+            <span class="info-label">Empresa</span>
+            <span class="info-value">SOB Solution<br><small>Co-fundador</small></span>
+          </div>
+          <div class="info-block">
+            <span class="info-label">Formação</span>
+            <span class="info-value">FIAP · Eng. de Software<br><small>2024 — Em curso</small></span>
+          </div>
+        </div>
+      </div>
+
+      <div class="sobre-stats reveal reveal-d3">
+        <div class="stat-item">
+          <span class="stat-num">2+</span>
+          <span class="stat-label">Anos de experiência</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-num">10+</span>
+          <span class="stat-label">Projetos realizados</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-num">1</span>
+          <span class="stat-label">Empresa fundada</span>
+        </div>
+        <div class="stat-item">
+          <span class="stat-num">FIAP</span>
+          <span class="stat-label">Universidade</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       EXPERIÊNCIA — 02
+  =========================================== -->
+  <section id="experiencia" class="section section--dark">
+    <div class="section-inner">
+      <div class="section-header">
+        <span class="sec-num">02</span>
+        <h2 class="sec-title">EXPERIÊNCIA</h2>
+        <hr class="sec-rule" />
+      </div>
+
+      <div class="exp-list">
+
+        <div class="exp-item reveal">
+          <div class="exp-left">
+            <p class="exp-period">2023 — PRESENTE</p>
+            <span class="exp-period-line"></span>
+          </div>
+          <div class="exp-body">
+            <h3 class="exp-role">Co-fundador &amp; Desenvolvedor</h3>
+            <p class="exp-company">SOB Solution</p>
+            <p class="exp-desc">Cofundei e lidero o desenvolvimento técnico da SOB Solution, uma empresa de tecnologia focada na criação de soluções digitais para pequenas e médias empresas. Sou responsável pela arquitetura de sistemas, desenvolvimento web front-end e back-end, além da gestão de projetos e relacionamento com clientes. A empresa nasceu da visão de democratizar o acesso a tecnologia de qualidade para negócios em crescimento.</p>
+            <div class="exp-tags">
+              <span class="exp-tag">Desenvolvimento Web</span>
+              <span class="exp-tag">Gestão de Projetos</span>
+              <span class="exp-tag">Liderança</span>
+              <span class="exp-tag">Arquitetura de Sistemas</span>
+              <span class="exp-tag">Empreendedorismo</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="exp-item reveal reveal-d1">
+          <div class="exp-left">
+            <p class="exp-period">2025 — PRESENTE</p>
+            <span class="exp-period-line"></span>
+          </div>
+          <div class="exp-body">
+            <h3 class="exp-role">Estagiário de Suporte de TI</h3>
+            <p class="exp-company">Planeja-TI</p>
+            <p class="exp-desc">Atuei no suporte técnico de TI, realizando diagnóstico e resolução de problemas em hardware e software, manutenção de infraestrutura de redes e atendimento a usuários. Desenvolvi forte capacidade analítica para identificação rápida de falhas e comunicação clara com usuários não técnicos. A experiência consolidou minha base em infraestrutura e processos de TI corporativo.</p>
+            <div class="exp-tags">
+              <span class="exp-tag">Suporte Técnico</span>
+              <span class="exp-tag">Redes</span>
+              <span class="exp-tag">Diagnóstico de Hardware</span>
+              <span class="exp-tag">Atendimento ao Usuário</span>
+              <span class="exp-tag">Infraestrutura TI</span>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       HABILIDADES — 03
+  =========================================== -->
+  <section id="habilidades" class="section">
+    <div class="section-inner">
+      <div class="section-header">
+        <span class="sec-num">03</span>
+        <h2 class="sec-title">HABILIDADES</h2>
+        <hr class="sec-rule" />
+      </div>
+
+      <div class="skills-cols reveal">
+
+        <div class="skills-col">
+          <p class="skills-col-title">TÉCNICAS</p>
+
+          <div class="skill-item">
+            <div class="skill-row">
+              <span class="skill-name">Desenvolvimento de Software</span>
+              <span class="skill-num">80</span>
+            </div>
+            <div class="skill-track">
+              <div class="skill-fill" data-w="80"></div>
+            </div>
+          </div>
+
+          <div class="skill-item">
+            <div class="skill-row">
+              <span class="skill-name">Desenvolvimento Web</span>
+              <span class="skill-num">75</span>
+            </div>
+            <div class="skill-track">
+              <div class="skill-fill" data-w="75"></div>
+            </div>
+          </div>
+
+          <div class="skill-item">
+            <div class="skill-row">
+              <span class="skill-name">Sistemas de Informação</span>
+              <span class="skill-num">70</span>
+            </div>
+            <div class="skill-track">
+              <div class="skill-fill" data-w="70"></div>
+            </div>
+          </div>
+
+          <div class="skill-item">
+            <div class="skill-row">
+              <span class="skill-name">Suporte Técnico</span>
+              <span class="skill-num">90</span>
+            </div>
+            <div class="skill-track">
+              <div class="skill-fill" data-w="90"></div>
+            </div>
+          </div>
+
+          <div class="skill-item">
+            <div class="skill-row">
+              <span class="skill-name">Diagnóstico de Sistemas</span>
+              <span class="skill-num">82</span>
+            </div>
+            <div class="skill-track">
+              <div class="skill-fill" data-w="82"></div>
+            </div>
+          </div>
+
+          <div class="skill-item">
+            <div class="skill-row">
+              <span class="skill-name">Gestão de Projetos</span>
+              <span class="skill-num">78</span>
+            </div>
+            <div class="skill-track">
+              <div class="skill-fill" data-w="78"></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="skills-col">
+          <p class="skills-col-title">COMPORTAMENTAIS</p>
+
+          <div class="skill-item">
+            <div class="skill-row">
+              <span class="skill-name">Trabalho em Equipe</span>
+              <span class="skill-num">95</span>
+            </div>
+            <div class="skill-track">
+              <div class="skill-fill" data-w="95"></div>
+            </div>
+          </div>
+
+          <div class="skill-item">
+            <div class="skill-row">
+              <span class="skill-name">Comunicação</span>
+              <span class="skill-num">88</span>
+            </div>
+            <div class="skill-track">
+              <div class="skill-fill" data-w="88"></div>
+            </div>
+          </div>
+
+          <div class="skill-item">
+            <div class="skill-row">
+              <span class="skill-name">Liderança</span>
+              <span class="skill-num">85</span>
+            </div>
+            <div class="skill-track">
+              <div class="skill-fill" data-w="85"></div>
+            </div>
+          </div>
+
+          <div class="skill-item">
+            <div class="skill-row">
+              <span class="skill-name">Inovação</span>
+              <span class="skill-num">80</span>
+            </div>
+            <div class="skill-track">
+              <div class="skill-fill" data-w="80"></div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       ÁREAS DE ATUAÇÃO — 04
+  =========================================== -->
+  <section id="areas" class="section section--dark">
+    <div class="section-inner">
+      <div class="section-header">
+        <span class="sec-num">04</span>
+        <h2 class="sec-title">ÁREAS DE ATUAÇÃO</h2>
+        <hr class="sec-rule" />
+      </div>
+
+      <div class="areas-grid">
+
+        <div class="area-item reveal">
+          <span class="area-idx">01</span>
+          <h3 class="area-name">Desenvolvimento Web</h3>
+          <p class="area-desc">Construção de aplicações web modernas — de interfaces responsivas a sistemas back-end robustos. Foco em performance, manutenibilidade e experiência do usuário.</p>
+        </div>
+
+        <div class="area-item reveal reveal-d1">
+          <span class="area-idx">02</span>
+          <h3 class="area-name">Sistemas de Informação</h3>
+          <p class="area-desc">Modelagem e implementação de sistemas que organizam, processam e distribuem informação de forma eficiente. Bancos de dados, APIs e integrações entre plataformas.</p>
+        </div>
+
+        <div class="area-item reveal reveal-d2">
+          <span class="area-idx">03</span>
+          <h3 class="area-name">Suporte Técnico</h3>
+          <p class="area-desc">Diagnóstico e resolução de problemas em hardware, software e redes. Atendimento técnico de alto nível com foco em agilidade, documentação e experiência do usuário final.</p>
+        </div>
+
+        <div class="area-item reveal reveal-d3">
+          <span class="area-idx">04</span>
+          <h3 class="area-name">Gestão de Projetos TI</h3>
+          <p class="area-desc">Planejamento, coordenação e entrega de projetos tecnológicos. Da definição de escopo ao acompanhamento de resultados, garantindo alinhamento entre tecnologia e objetivos de negócio.</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       FORMAÇÃO — 05
+  =========================================== -->
+  <section id="formacao" class="section">
+    <div class="section-inner">
+      <div class="section-header">
+        <span class="sec-num">05</span>
+        <h2 class="sec-title">FORMAÇÃO</h2>
+        <hr class="sec-rule" />
+      </div>
+
+      <div class="edu-list">
+
+        <div class="edu-item reveal">
+          <div class="edu-year">2024</div>
+          <div class="edu-body">
+            <span class="edu-badge">Em curso</span>
+            <h3 class="edu-title">Engenharia de Software</h3>
+            <p class="edu-school">FIAP — Faculdade de Informática e Administração Paulista</p>
+            <p class="edu-desc">Bacharelado em Engenharia de Software com foco em desenvolvimento de sistemas, arquitetura de software, metodologias ágeis e gestão de projetos de TI. Formação que combina teoria sólida com projetos práticos aplicados ao mercado.</p>
+          </div>
+        </div>
+
+        <div class="edu-item reveal reveal-d1">
+          <div class="edu-year">2025</div>
+          <div class="edu-body">
+            <span class="edu-badge">Em curso</span>
+            <h3 class="edu-title">Estágio em Suporte de TI</h3>
+            <p class="edu-school">Planeja-TI</p>
+            <p class="edu-desc">Experiência prática em suporte técnico corporativo, cobrindo manutenção de equipamentos, gestão de chamados, configuração de redes e atendimento ao usuário. Formação complementar em ambiente profissional real.</p>
+          </div>
+        </div>
+
+        <div class="edu-item reveal reveal-d2">
+          <div class="edu-year">2023</div>
+          <div class="edu-body">
+            <span class="edu-badge">Fundação</span>
+            <h3 class="edu-title">Co-fundador — SOB Solution</h3>
+            <p class="edu-school">SOB Solution · São Paulo, Brasil</p>
+            <p class="edu-desc">Fundação e estruturação de empresa de tecnologia. Processo que envolveu aprendizados em empreendedorismo, legalização de negócios, desenvolvimento de produto, estratégia comercial e construção de equipe técnica.</p>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ==========================================
+       CONTATO — 06
+  =========================================== -->
+  <section id="contato" class="section">
+    <div class="section-inner">
+      <div class="section-header">
+        <span class="sec-num">06</span>
+        <h2 class="sec-title">CONTATO</h2>
+        <hr class="sec-rule" />
+      </div>
+
+      <div class="contact-layout">
+
+        <div class="contact-left reveal">
+          <p>Aberto a novas oportunidades, projetos e parcerias. Se você tem algo interessante em mente — seja uma vaga, um projeto freelance ou apenas uma conversa sobre tecnologia — fale comigo.</p>
+          <a class="big-email" href="mailto:vitorpnascimento2005@gmail.com">vitorpnascimento2005@gmail.com</a>
+          <div class="contact-socials">
+            <a href="https://www.linkedin.com/in/vitor-nascimento-25796224a/" target="_blank" rel="noopener noreferrer" class="contact-social-link">LinkedIn</a>
+            <a href="https://github.com/vitorpnascimento" target="_blank" rel="noopener noreferrer" class="contact-social-link">GitHub</a>
+          </div>
+        </div>
+
+        <div class="contact-right reveal reveal-d2">
+          <form id="contactForm" class="contact-form" novalidate>
+            <div class="form-row">
+              <div class="form-field">
+                <label class="form-label" for="fNome">Nome</label>
+                <input type="text" id="fNome" name="nome" placeholder="Seu nome" autocomplete="name" />
+                <span class="field-err" id="errNome"></span>
+              </div>
+              <div class="form-field">
+                <label class="form-label" for="fEmail">E-mail</label>
+                <input type="email" id="fEmail" name="email" placeholder="seu@email.com" autocomplete="email" />
+                <span class="field-err" id="errEmail"></span>
+              </div>
+            </div>
+            <div class="form-field">
+              <label class="form-label" for="fAssunto">Assunto</label>
+              <select id="fAssunto" name="assunto">
+                <option value="" disabled selected>Selecione um assunto</option>
+                <option value="Oportunidade de Trabalho">Oportunidade de Trabalho</option>
+                <option value="Projeto Freelance">Projeto Freelance</option>
+                <option value="Parceria">Parceria</option>
+                <option value="Outro">Outro</option>
+              </select>
+            </div>
+            <div class="form-field">
+              <label class="form-label" for="fMensagem">Mensagem</label>
+              <textarea id="fMensagem" name="mensagem" placeholder="Conte-me mais sobre o que você tem em mente..."></textarea>
+              <span class="field-err" id="errMensagem"></span>
+            </div>
+            <button type="submit" class="btn-send">Enviar mensagem →</button>
+            <div id="formFeedback"></div>
+          </form>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <p class="footer-brand-name">VN.</p>
+          <p class="footer-brand-tagline">Engenheiro de Software · São Paulo, Brasil</p>
+        </div>
+        <nav class="footer-nav" aria-label="Footer navigation">
+          <a href="#home">Início</a>
+          <a href="#sobre">Sobre</a>
+          <a href="#experiencia">Experiência</a>
+          <a href="#habilidades">Habilidades</a>
+          <a href="#contato">Contato</a>
+        </nav>
+      </div>
+      <div class="footer-bottom">
+        <p class="footer-copy">&copy; <span id="year"></span> Vitor Nascimento. Todos os direitos reservados.</p>
+        <div class="footer-socials">
+          <a href="https://www.linkedin.com/in/vitor-nascimento-25796224a/" target="_blank" rel="noopener noreferrer" class="footer-soc">LinkedIn</a>
+          <a href="https://github.com/vitorpnascimento" target="_blank" rel="noopener noreferrer" class="footer-soc">GitHub</a>
+          <a href="mailto:vitorpnascimento2005@gmail.com" class="footer-soc">Email</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scroll to Top -->
+  <button id="scrollTop" aria-label="Voltar ao topo">
+    <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+      <line x1="12" y1="19" x2="12" y2="5"></line>
+      <polyline points="5 12 12 5 19 12"></polyline>
+    </svg>
+  </button>
+
+  <script src="script.js"></script>
+</body>
+</html>
